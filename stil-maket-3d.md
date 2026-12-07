@@ -199,6 +199,8 @@ Repo rules come first: the Solar Insider logo (logo.md) sits top-centre, so in v
 
 Starting point: copy `maket-3d-index.html` → `index.html`, `maket-3d-sahne.js` → `sahne.js`, `maket-3d-render.mjs` → `render.mjs` from REPO into the video folder and rebuild the scene for the topic (the file is a worked example: kiremit çatıya panel montajı). Copy `three.module.js` + `three.core.js` (build/) and `RoomEnvironment.js`, `RoundedBoxGeometry.js` (examples/jsm/…) from `araclar/paketler/node_modules/three/` into the video folder's `lib/`; if three is missing, `npm install --save-exact three@0.186.1` inside `araclar/paketler/`. Fonts (Instrument Serif Italic, Plus Jakarta Sans) from the google/fonts GitHub repo into the video folder.
 
+Target look: `REPO` + `maket-3d-ornek.jpg` — nine frames of the first approved test video (night wide shot, day close-ups with callouts, rails with numbered rings, clamp macros, x-ray load path, day pull-back). Download it into the video folder (`curl -s -o ornek.jpg …`), look at it before building and again next to your own storyboard; the new video must look like the same designer made it. It predates the logo rule, so its tag pill/headline sit higher than they must now (y ≥ 200 px), and it has no logo.
+
 Lessons from the first test video:
 - **Headline scrim:** when the object fills the frame (close-ups, big surfaces), draw a backdrop-coloured vertical gradient over the top ~560 px (opacity 0.96 → 0) after the 3D image and before the headline. Without it the headline sits on busy geometry.
 - **Day caption:** on mid-grey/dark objects in the day mood, put the karaoke phrase on a frosted rounded plate `rgba(250,250,248,0.8)` with navy text; at night use white text with a soft shadow, no plate.

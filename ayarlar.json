@@ -2,13 +2,13 @@
   "_not": "Seslendirme ve ses ayarları. Anahtarlar burada DEĞİL, kullanıcının bilgisayarındaki .env dosyasında durur. Sesi/hızı değiştirmek aynı metinli videoları yeniden seslendirtir.",
   "sira": ["ai33", "elevenlabs"],
   "ai33": {
-    "ses": "elevenlabs_cWVxITrm3nn4UZgIKhad",
+    "ses": "elevenlabs_IuRRIAcbQK5AQk1XevPj",
     "hiz": 1.2,
     "yanitSn": 15,
     "uretimSn": 300
   },
   "elevenlabs": {
-    "ses": "cWVxITrm3nn4UZgIKhad",
+    "ses": "IuRRIAcbQK5AQk1XevPj",
     "model": "eleven_v3",
     "hiz": 1.2,
     "sttModel": "scribe_v1"

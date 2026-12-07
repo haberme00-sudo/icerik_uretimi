@@ -100,7 +100,8 @@ Platform verilmezse sorma: **LinkedIn + Instagram** ikisi için birden hazırla 
 | **Yaygın yanlış** | "Panel ne kadar soğuksa o kadar iyi üretir. Peki neden?" |
 
 **Kanca kuralları**
-- **Video:** İlk cümle kancadır, 3 saniyeyi geçmez. Başına `[curious]` (soru) ya da `[excited]` (şaşırtıcı bilgi) etiketi konur.
+- **Video:** İlk cümle kancadır ve **olabildiğince kısadır: en fazla 6–7 kelime, yaklaşık 2 saniye.** Tek soru ya da tek şaşırtıcı bilgi; yan cümle, açıklama, "biliyor musunuz" gibi giriş yok. Uzun kanca dikkati kaçırır (kullanıcı geri bildirimi, 2026-12-07). Başına `[curious]` (soru) ya da `[excited]` (şaşırtıcı bilgi) etiketi konur.
+  - İyi: "Güneş varken santral neden zarar eder?" (6 kelime). Kötü: "Hiç düşündünüz mü, güneşin en güçlü olduğu öğle saatlerinde bazı santraller neden para kaybediyor?"
   - İlk karede görüntü **hareket halinde** başlar. Boş başlık ekranı, logo girişi ya da "Merhaba" yok.
   - Kanca cümlesi ekranda büyük başlık olarak da görünür. Ses kapalı izleyen de anlamalı.
 - **Carousel:** Kapak slaytı kancadır. Başlık tek başına merak uyandırmalı, alt başlık neyi öğreneceğini söylemeli.
@@ -111,15 +112,24 @@ Platform verilmezse sorma: **LinkedIn + Instagram** ikisi için birden hazırla 
   - Kancada ürün ya da marka adı
   - Sonda "takip et", "kaydet"
 
-**Anlatım akışı** (video ~35–40 sn / carousel 5–9 slayt)
+**Anlatım akışı** (video ~25–30 sn / carousel 5–9 slayt)
 1. **Kanca** (0–3 sn / kapak): soru ya da şaşırtıcı bilgi
 2. **Bağlam** (neden önemli, kimi etkiliyor): kısa, tek fikir
 3. **Açıklama** (2–3 bölüm): mekanizma adım adım, her bölümde tek fikir, somut örnek ya da rakam
 4. **"Aha" anı:** kancadaki sorunun net cevabı. En güçlü görsel burada olur (`[excited]` uygun).
 5. **Kapanış:** akılda kalan tek, kısa ve net cümle; istenirse kancaya geri bağlanır. Fısıltı, `[softly]` ya da üç noktayla yavaşlatma yok. Çağrı yok. Videoda ardından logo kapanışı gelir (`logo.md`).
 
+**Faydalı ve akılda kalıcı (her içerik)**
+İzleyici artık hatırlamayacağı bilgiyi istemiyor (kullanıcı geri bildirimi, 2026-12-07). Bu yüzden:
+- **Önce "akılda kalacak tek cümle"yi yaz:** İzleyen videoyu bitirince neyi hatırlayacak ve bu onun işine ne yarayacak? Bu cümle yazılamıyorsa ya da işe yaramıyorsa konuyu daralt ya da değiştir.
+- **Her cümle bu bilgiye hizmet eder.** Hatırlanmayacak ayrıntı, tarihçe, tanım yığını, "ilginç ama işe yaramaz" bilgi çıkarılır. Bir cümle çıkarıldığında anlam bozulmuyorsa o cümle gitmeli.
+- **En fazla 3 bilgi parçası.** Akılda tek bir rakam ya da tek bir kıyas kalsın; gerekirse kancada sorulup kapanışta tekrar edilsin.
+- **Fayda somut olsun:** izleyen bir şeyi daha iyi anlamalı, bir hatayı fark etmeli ya da bir kararı daha bilinçli vermeli.
+- **Kapanış cümlesi bu bilgidir:** kısa, ezberlenebilir, tekrar edilebilir.
+
 **Senaryo kontrolü (yazdıktan sonra):**
-- İlk cümle tek başına durdurur mu?
+- İlk cümle en fazla 6–7 kelime mi ve tek başına durdurur mu?
+- Akılda kalacak tek cümle belli mi, kapanışta söyleniyor mu? İşe yaramayan cümle kaldı mı?
 - Kancanın cevabı videoda/carousel'de var mı?
 - Her bölüm tek fikir mi?
 - Jargon açıklandı mı?
@@ -130,19 +140,38 @@ Platform verilmezse sorma: **LinkedIn + Instagram** ikisi için birden hazırla 
 Kullanıcı ilk örnek videoyu sıkıcı buldu. Sebepleri ölçüldü: yavaş konuşma (dakikada ~120 kelime), konuşmanın ~%25'i sessizlik, ders kitabı gibi sıralama cümleleri, müziksiz boşluklar, uzun süre değişmeyen görüntü. Bu yüzden:
 
 **Metin (seslendirme ve carousel yazıları)**
-- **Kısa cümle:** çoğu cümle 6–12 kelime. Bir cümlede tek bilgi.
+- **Kısa cümle:** çoğu cümle 4–10 kelime. Bir cümlede tek bilgi.
 - **Konuşma dili:** "…dır/dir" yığını değil, birine anlatır gibi. Gerekirse "siz" diye hitap et ("Santraliniz öğle saatinde…").
 - **Sıralama yerine soru–cevap zinciri:** "Panel cam, film ve hücreden oluşur" yerine "Peki ışığı elektriğe çeviren ne? Camın altındaki ince silisyum hücreler." Her bölüm küçük bir merakı açıp kapatsın.
 - **Somut ol:** soyut ifade yerine sayı, nesne, saat, yer ("öğle saatinde", "bir futbol sahası kadar").
 - **Gereksiz giriş yok:** "Bu videoda… anlatacağız", "Merhaba", "Bildiğiniz gibi" yok. Doğrudan konuya gir.
 - **Üç nokta (…) ve `[softly]` yok:** seslendirmede uzun duraklama ve yavaşlama yaratıyor. Tonlamayı soru ve ünlem işaretiyle ver. Duygu etiketi en fazla 2–3 yerde: kancada `[curious]`, "aha" anında `[excited]`.
-- **Uzunluk:** ~450–520 karakter (≈ 30–35 sn, duraklamalar kırpıldıktan sonra).
+- **Uzunluk:** ~350–450 karakter (≈ 25–30 sn, duraklamalar kırpıldıktan sonra). Kısa olan daha iyi: bilgi biterse video da biter, doldurma yok.
 
 **Ses** (otomatik, `ayarlar.json`): hız 1.2; uzun duraklamalar kırpılır; konuşmanın altında çok düşük müzik, konuşma aralarında hafifçe yükselir.
 
 **Görüntü temposu (video)**
-- **Her 3–5 saniyede yeni bir görsel gelişme:** yeni parça çizilir, kamera yaklaşır/kayar, rakam sayar, grafik akar, etiket belirir. Bir görüntü 5 sn'den uzun hareketsiz kalmaz.
-- **Bekleme yok:** anlatım bir şeyi söylediği anda (çapa) görüntüde o olur. Çizim, sesin gerisinde kalmaz. Sahne geçişleri kısa olur (0,3–0,6 sn).
+- **Hızlı ve akıcı (kullanıcı geri bildirimi, 2026-12-07: dikkat çabuk dağılıyor):** her 1,5–3 saniyede yeni bir görsel gelişme olur: yeni parça çizilir, kamera yaklaşır/kayar, rakam sayar, grafik akar, etiket belirir. Bir görüntü 2,5 sn'den uzun hareketsiz kalmaz. Bir sahne 3–6 sn sürer.
+- **Hareketler kısa:** öğe girişleri 0,25–0,4 sn, kamera hareketleri sahne boyunca sürer ama belirgin hızdadır (sezilmeyecek kadar yavaş değil). İlk 2 saniyede ekranda mutlaka bir hareket olur.
+- **Stil dosyalarındaki tempo burada sıkıştırılır:** stil promptlarında "slow, calm, deliberate" gibi yavaş zamanlamalar varsa stilin görünüşü korunur, temposu bu dosyadan gelir.
+- **Bekleme yok:** anlatım bir şeyi söylediği anda (çapa) görüntüde o olur. Çizim, sesin gerisinde kalmaz. Sahne geçişleri kısa olur (0,2–0,4 sn).
 - **Hareket hep sürsün:** sahne "bitmiş" görünse bile hafif bir hareket devam eder (akış okları, yavaş kamera kayması, parıltı).
 
-**Kontrol:** Senaryo yazıldıktan sonra yüksek sesle okunuyormuş gibi gözden geçir. Uzun cümleyi böl, sıralamayı soruya çevir, üç noktayı kaldır. Kontrol karelerinde (1,5 sn'de bir) art arda 3 karede (≈4,5 sn) görüntü neredeyse aynıysa o sahneye hareket ekle.
+**Kontrol:** Senaryo yazıldıktan sonra yüksek sesle okunuyormuş gibi gözden geçir. Uzun cümleyi böl, sıralamayı soruya çevir, üç noktayı kaldır. Kontrol karelerinde (1,5 sn'de bir) art arda 2 karede (≈3 sn) görüntü neredeyse aynıysa o sahneye hareket ekle.
+
+## 7. "Yapay zekâ çöpü" gibi görünmesin (video + görsel + carousel)
+İzleyici, aynı kalıpla üretilmiş binlerce içeriği ilk saniyede tanıyıp kaydırıyor (kullanıcı geri bildirimi, 2026-12-07). Kodla üretmek sorun değil. Sorun, üzerinde düşünülmemiş ilk çıktıyı olduğu gibi yayınlamak. Beş işaret ve karşılıkları:
+
+| İşaret | Yapma | Yap |
+|---|---|---|
+| **1. Konu** | Herkesin anlattığı genel bir konuyu herkesin açısından anlatmak | "Buna biz ne katıyoruz?" sorusunun açık bir cevabı olsun: sahadan bir gözlem, Türkiye'ye özgü bir veri (EPİAŞ, EPDK, Resmî Gazete), şaşırtan bir sonuç, sık yapılan bir hata. Cevap yoksa açıyı değiştir. |
+| **2. Metin** | Bir soruyla açılıp ansiklopedi maddesi gibi devam etmek: bilgi doğru ama anlatan kimse yok | Bir anlatıcı olsun: bakış açısı, somut küçük bir sahne (belirli bir santral, belirli bir saat, bir rakam), bir dönüş anı. Bilgi o hikâyenin içinde verilir. Profesyonel tonu bozmayan ölçülü bir gözlem ya da espri olabilir. |
+| **3. Ses** | Dümdüz okuma: nerede şaşıracağı, nerede duracağı belli değil | Vurguyu metinde kur: dönüşten önce kısa bir cümleyle nefes, şaşırtıcı anda `[excited]`, cümle uzunluğunda ritim değişimi (kısa, kısa, uzun). Ses dosyası tek tonda akıyorsa metni yeniden yaz. |
+| **4. Görüntü** | Koyu zemin, parlayan kutular, üstte ilerleme çubuğu, numaralı üç madde, altta standart altyazı şablonu | Her videonun konuya özgü tek bir görsel fikri olsun: bir metafor, bir nesne, bir sahne. **Numaralı adım başlıkları ("ADIM 1, 2, 3") ve ilerleme çubuğu kullanma.** Altyazı her stilde o stilin malzemesiyle ve sahneye yerleşik görünsün, her videoda aynı şablon olmasın. |
+| **5. Kurgu** | Her öğe aynı şekilde belirir: kutu gelir, yazı gelir, kutu gelir, yazı gelir | Giriş yöntemlerini değiştir: sert kesme, bir nesnenin ötekine dönüşmesi, eşleşen geçiş, kameranın bir şeyin içine dalması. Ritmi kır (hızlı, hızlı, kısa bir durak). En az bir beklenmedik görsel an olsun. |
+
+**Kanca ile ilişkisi:** §5'teki soru kancası serbest, ama ardından ansiklopedi gelmez. Sorudan hemen sonra somut bir sahne ya da şaşırtıcı bir gerçek gelir.
+
+**İlk çıkanı teslim etme**
+- Storyboard'u gösterirken tek satır yaz: **"Bu videoyu benzerlerinden ayıran şey: …"** Bu satır yazılamıyorsa storyboard hazır değildir; önce konuyu ya da görsel fikri değiştir.
+- İlk kontrol karelerinden ve ses dosyasından sonra içeriği bu beş işarete göre kendin eleştir. En az bir düzeltme turu yap, sonra kullanıcıya göster.
